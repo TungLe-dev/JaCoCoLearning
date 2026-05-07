@@ -23,7 +23,7 @@ jobs:
       # Chạy test và verify coverage
       # Lệnh này sẽ sinh ra report và kiểm tra rule 80% (nếu fail, workflow sẽ dừng tại đây)
       - name: Build and run tests with Maven
-        run: mvn clean verify
+        run: mvn -U clean verify
 
       # Upload báo cáo JaCoCo lên GitHub Artifacts
       # Bước này dùng if: always() để đảm bảo report luôn được upload ngay cả khi build fail (do coverage không đủ 80%)
